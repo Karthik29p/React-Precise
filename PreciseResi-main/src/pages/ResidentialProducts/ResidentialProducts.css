@@ -1,0 +1,403 @@
+/* ===== PAGE ===== */
+.rp-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+}
+
+/* ===== BANNER ===== */
+.rp-banner {
+  background: #282826;
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+}
+
+.rp-banner-heading {
+  font-size: 64px;
+  color: #f2efec;
+  text-transform: uppercase;
+  font-family: 'Vanilla Bold', serif;
+}
+
+.rp-contact-btn {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: rotate(-90deg) translateY(-50%);
+  background: #282826;
+  color: #fff;
+  padding: 10px 30px;
+  border: none;
+}
+
+/* ===== SUB NAV TOP ===== */
+.rp-subnav-top {
+  background: #ffffff;
+  border-bottom: 1px solid #e5dece;
+}
+
+.rp-subnav-top-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 12px 55px 0;
+}
+
+.rp-subnav-residential-text {
+  border: 1px solid #282826;
+  padding: 6px 20px;
+  font-weight: 700;
+  background: #fff;
+}
+
+.rp-subnav-whats-new {
+  border: 1px solid #282826;
+  padding: 6px 20px;
+  background: #fff;
+  cursor: pointer;
+}
+
+/* ===== SUB NAV BOTTOM (FIXED) ===== */
+.rp-subnav-bottom {
+  background: #282826;
+}
+
+.rp-subnav-bottom-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 55px;
+}
+
+/* 🔥 THIS IS THE MAIN FIX */
+.rp-subnav-link {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 24px;
+  font-size: 14px;
+  color: #f2efec;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+/* remove weird gaps */
+.rp-subnav-link + .rp-subnav-link {
+  border-left: 1px solid rgba(255,255,255,0.1);
+}
+
+.rp-subnav-link:hover {
+  opacity: 0.8;
+}
+
+.rp-subnav-link-active {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* ===== PRODUCTS ===== */
+.rp-products-section {
+  padding: 48px 0;
+}
+
+.rp-products-inner {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 55px;
+}
+
+.rp-section-heading {
+  font-size: 42px;
+  margin-bottom: 20px;
+  font-family: 'Vanilla Bold', serif;
+}
+
+/* ===== TIER ===== */
+.rp-tab-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rp-tab-active-btn {
+  background: #f2efec;
+  border: 1px solid #282826;
+  padding: 10px 20px;
+  font-weight: 700;
+}
+
+.rp-tab-label {
+  margin-left: auto;
+  font-weight: 600;
+}
+
+.rp-pagination {
+  display: flex;
+  gap: 8px;
+}
+
+.rp-page-btn {
+  width: 44px;
+  height: 44px;
+  background: #e5dece;
+  border: none;
+  cursor: pointer;
+}
+
+.rp-page-btn-active {
+  background: #282826;
+  color: #fff;
+}
+
+/* ===== CRITERIA ===== */
+.rp-criteria-panel {
+  margin-bottom: 40px;
+}
+
+.rp-ct {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rp-ct td {
+  padding: 16px;
+  border: 1px solid #e5dece;
+}
+
+.rp-ct-label {
+  font-weight: 700;
+  width: 20%;
+}
+
+.rp-ct-value {
+  background: #f5f1eb;
+}
+
+.rp-ct-info {
+  font-size: 13px;
+}
+
+.rp-criteria-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.rp-see-more-btn {
+  background: #282826;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+}
+
+/* ===== TABLE HEADER ===== */
+.rp-table-header {
+  background: #282826;
+}
+
+.rp-table-header .rp-pc-label {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* ===== PRODUCT TABLE ===== */
+.rp-product-card-row {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+
+.rp-product-card-row:hover {
+  background: #f5f1eb;
+}
+
+.rp-product-card-alt {
+  background: #f9f6f2;
+}
+
+.rp-product-card-selected {
+  background: #e5dece;
+}
+
+.rp-pc-grid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 16px;
+  flex: 1;
+  padding: 16px;
+}
+
+.rp-pc-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-pc-label {
+  font-size: 12px;
+  color: #8a8a87;
+}
+
+.rp-pc-value {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* ===== RADIO ===== */
+.rp-pc-radio {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.rp-radio {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #999;
+  border-radius: 50%;
+}
+
+.rp-radio-selected {
+  border: 6px solid #282826;
+}
+
+/* ===== FOOTER ===== */
+.rp-table-footer {
+  display: flex;
+  gap: 20px;
+  padding-top: 24px;
+}
+
+.rp-start-calc-btn {
+  margin-left: auto;
+  background: #282826;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+}
+
+/* ===== KEY CRITERIA ===== */
+.rp-key-criteria {
+  padding: 60px 0;
+}
+
+.rp-key-criteria-inner {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 55px;
+}
+
+.rp-kc-card {
+  background: #f7f5f2;
+  padding: 40px;
+}
+
+.rp-kc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.rp-kc-block-title {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+
+  .rp-pc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rp-product-card-row {
+    flex-direction: column;
+  }
+
+  .rp-table-header {
+    display: none;
+  }
+
+  .rp-kc-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== HEADER ROW FIX ===== */
+.rp-table-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 40px 0 16px;
+}
+
+/* LEFT TITLE */
+.rp-table-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #282826;
+}
+
+/* RIGHT SIDE WRAPPER */
+.rp-table-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* SORT BLOCK */
+.rp-table-sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rp-sort-label {
+  font-size: 14px;
+  color: #282826;
+}
+
+/* SELECT */
+.rp-sort-select {
+  height: 40px;
+  padding: 0 36px 0 12px;
+  border: 1px solid #E5DECE;
+  background: #f5f1eb;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* SEARCH BUTTON */
+.rp-search-icon {
+  width: 40px;
+  height: 40px;
+  background: #f5f1eb;
+  border: 1px solid #E5DECE;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* SEARCH BAR */
+.rp-search-bar {
+  margin-bottom: 16px;
+}
+
+.rp-search-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #E5DECE;
+}
